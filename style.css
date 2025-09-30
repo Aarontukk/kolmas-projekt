@@ -1,0 +1,42 @@
+h1 {
+    font-style: italic;
+    color: rgb(255, 255, 0);
+    text-align: center;
+    text-size-adjust:
+        2em
+}
+
+h2 {
+    text-align: center;
+    text-size-adjust: 2em;
+    font-style: italic;
+    color: rgb(255, 255, 0);
+}
+
+p {
+    text-align: center;
+    color: rgb(255, 255, 0);
+}
+
+a:hover {
+    color: rgb(255, 0, 0);
+}
+
+html {
+    background-color: blueviolet;
+    max-width: 5oem;
+    margin: 0% auto;
+}
+
+.eriline {
+    color: rgb(221, 255, 0);
+    text-decoration: line-through;
+}
+
+a {
+    text-align: center;
+    color: rgb(255, 255, 0);
+    text-decoration: none;
+}
+
+li{text-align: center;}
